@@ -1,0 +1,6 @@
+{
+  "name": "3D Virtual Chemistry Laboratory - by grade 10A students ",
+  "description": "Interactive 3D virtual chemistry laboratory with manual stoichiometry, volumetric gases, 3D molecular bonding, precision and accuracy theory, 118-element occurrence and extraction guide, PDF report export, and Professor Manuhe AI guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
